@@ -236,3 +236,5 @@ Claude Codeで以下のようなお試しプロンプトを送ってみます。
 ## 参考
 
 この記事の作成に使用したサンプルコードは以下に格納しています。
+
+https://github.com/OchiShuji/claude-code-otel/tree/main
