@@ -2,3 +2,4 @@ tf/.terraform
 tf/.terraform.lock.hcl
 terraform.tfstate*
 .DS_Store
+blog
