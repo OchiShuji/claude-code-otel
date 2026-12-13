@@ -1,6 +1,4 @@
-tf/.terraform/*
+tf/.terraform
 tf/.terraform.lock.hcl
-tf/terraform.tfstate
-tf/terraform.tfstate.backup
+terraform.tfstate*
 .DS_Store
-.gitignore
